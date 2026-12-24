@@ -1,0 +1,6 @@
+node_modules
+dist
+.env
+.env.local
+src/App-backup.jsx
+src/App-backup.css
